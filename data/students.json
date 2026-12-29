@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Anu",
+    "registerNumber": "BCA001",
+    "department": "Computer Application",
+    "year": "2",
+    "email": "Anu@gmail.com",
+    "phone": "9876543210"
+  },
+  {
+    "id": 2,
+    "name": "Athuliya",
+    "registerNumber": "BCA002",
+    "department": "Computer Application",
+    "year": "2",
+    "email": "liya@gmail.com",
+    "phone": "9863823210"
+  },
+  {
+    "id": 3,
+    "name": "Zara",
+    "registerNumber": "BCA003",
+    "department": "Computer Application",
+    "year": "2",
+    "email": "Zaaraa@gmail.com",
+    "phone": "9876567893"
+  },
+  {
+    "name": "Diya",
+    "registerNumber": "IF006",
+    "department": "Information Technology",
+    "year": "1",
+    "email": "diyazzzz@gmail.com",
+    "phone": "8976896547",
+    "id": 4
+  },
+  {
+    "name": "Madhu",
+    "registerNumber": "CS003",
+    "department": "Computer Science",
+    "year": "3",
+    "email": "madthumitha@gmail.com",
+    "phone": "9870623458",
+    "id": 5
+  }
+]

@@ -1,0 +1,46 @@
+{
+    "2026-12-29": [
+        {
+            "studentId": 1,
+            "status": "Absent"
+        },
+        {
+            "studentId": 2,
+            "status": "Absent"
+        },
+        {
+            "studentId": 3,
+            "status": "Absent"
+        },
+        {
+            "studentId": 4,
+            "status": "Present"
+        },
+        {
+            "studentId": 5,
+            "status": "Present"
+        }
+    ],
+    "2026-12-28": [
+        {
+            "studentId": 1,
+            "status": "Present"
+        },
+        {
+            "studentId": 2,
+            "status": "Present"
+        },
+        {
+            "studentId": 3,
+            "status": "Absent"
+        },
+        {
+            "studentId": 4,
+            "status": "Present"
+        },
+        {
+            "studentId": 5,
+            "status": "Absent"
+        }
+    ]
+}
